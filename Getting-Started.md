@@ -1,15 +1,11 @@
 # Installation
 
 ## Download Repository
-Clone this repository either via http
+Clone this repository either via http, ssh or your preferred method.
 ``` bash
-git clone https://github.com/PG642/RLBot.git 
+git clone https://github.com/PG642/RLBot.git         # http
+git clone git@github.com:PG642/RLBot.git             # ssh
 ```
-or by using ssh
-``` bash
-git clone git@github.com:PG642/RLBot.git
-```
-or with your preferred method.
 
 ## Install packages
 Install all required packages with conda or pip. Make sure you are in the root directory of our repository.

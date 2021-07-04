@@ -1,0 +1,1 @@
+This page describes the initial situation on which we build our RL bot.

@@ -2,7 +2,7 @@ The folder [scenarios](https://github.com/PG642/RLBot/blob/main/src/scenarios) c
 All configuration related to the bot (path to the actual bot scrip, accessory config like settings paths etc.) are located in the <exercise>_bot.cfg. Same goes for the <exercise>_match.cfg containing all match related configuration.
 Logic on how an exercise is created, the initial game state, how the exercise is to be graded etc. can be found in the <exercise>_training.py containing the specified Exercise dataclass and needed graders. The runner script can be run simply executing the main of the script.
 
-# Test exercise
+# Test Exercise
 The test exercise is used to run predefined scenarios to log relevant game state information. Therefore a JSON file is needed that describes the scenario. Needed values / the file format of a such a scenario is as follows:
 ```json
   "time": 10.0,

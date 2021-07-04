@@ -67,8 +67,8 @@ The test exercise is used to run predefined scenarios to log relevant game state
     }]
 }
 ```
-This scenario file is loaded from a `settings.json` (referred to as **scenario_settings**) specifying all path information. This itself is loaded from the path specified in the `settings.json` in [exercise directory](src/scenarios/Test/settings.json).
+This scenario file is loaded from a `settings.json` (referred to as **scenario_settings**) specifying all path information. This itself is loaded from the path specified in the `settings.json` in [exercise directory](https://github.com/PG642/RLBot/blob/main/src/scenarios/Test/settings.json).
 By running the `test_runner.py` the currently specified scenario in the **scenario_settings** is loaded and run by the exercise / bot. All game packets received during runtime are then logged to a file created in the RLBot output directory specified in **scenario_settings** and named after the scenario name.
 
 # Goalie Exercise
-A basic exercise to test out transfer learning from Roboleague to RLBot was created in [goalie](src/scenarios/goalie). It contains all the needed configs and runners.
+A basic exercise to test out transfer learning from Roboleague to RLBot was created in [goalie](https://github.com/PG642/RLBot/blob/main/src/scenarios/goalie). It contains all the needed configs and runners.

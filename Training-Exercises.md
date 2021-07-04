@@ -1,4 +1,4 @@
-The folder [scenarios](src/scenarios) contains exercise scenarios and training runners. Exercises are typically composed of a bot config, a match config, a exercise / training class and a runner script. 
+The folder [scenarios](https://github.com/PG642/RLBot/blob/main/src/scenarios) contains exercise scenarios and training runners. Exercises are typically composed of a bot config, a match config, a exercise / training class and a runner script. 
 All configuration related to the bot (path to the actual bot scrip, accessory config like settings paths etc.) are located in the <exercise>_bot.cfg. Same goes for the <exercise>_match.cfg containing all match related configuration.
 Logic on how an exercise is created, the initial game state, how the exercise is to be graded etc. can be found in the <exercise>_training.py containing the specified Exercise dataclass and needed graders. The runner script can be run simply executing the main of the script.
 

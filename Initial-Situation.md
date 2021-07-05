@@ -1,1 +1,3 @@
-This page describes the initial situation on which we build our RL bot.
+The [RLBot](https://github.com/RLBot/RLBot) Framework allows a user to configure a bot that can be used in a local Rocket League Match. Initially we based our project on the [RLBotPythonExample](https://github.com/RLBot/RLBotPythonExample) which already provided the user with a simple yet fully functional bot. 
+
+In addition to the bot it provided a simple training scenario. These training scenarios use the [RLBotTraining](https://github.com/RLBot/RLBotTraining) framework to implement scenarios in which the bot can be tested and evaluated.
